@@ -1,0 +1,794 @@
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+}
+body{
+    font-family: var(--font-family);
+}
+#nav .container{
+    width: 1050px;
+}
+
+#nav ul li a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    padding: 18px 23px;
+    text-transform: uppercase;
+    position: relative;
+}
+#nav ul li a::after{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: black;
+    left: 0;
+    bottom: 0 ;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.5s;
+}
+#nav ul li a:hover::after{
+    visibility: visible;
+    opacity: 1;
+    width: 100%;
+}
+
+#banner .container{
+    width: 1050px;
+}
+
+#banner h4{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+
+#banner h2{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+}
+#banner p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+}
+
+#banner .btns a:first-child{
+    background-color: rgb(222, 222, 78);
+    padding: 16px 45px;
+    display: inline-flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    line-height: 0;
+    border-radius: 20px;
+    width: 209px;
+    height: 69px;
+}
+
+#banner .btns a:hover:first-child{
+    background: transparent;
+    outline: 1px solid black;
+    color: black;
+}
+
+#banner .btns a:first-child span{
+    margin-left: 12px;
+}
+
+#banner .btns a:last-child{
+    background-color: transparent;
+    outline: 1px solid black;
+    padding: 16px 20px;
+    display: inline-flex;
+    align-items: center;
+    color: black;
+    text-decoration: none;
+    line-height: 0;
+    border-radius: 20px;
+    margin-left: 10px;
+    border: 1px solid #000;
+    width: 209px;
+    height: 69px;
+}
+#banner .btns a:hover:last-child{
+    background: transparent;
+    color: white;
+    background-color: rgba(72, 39, 15, 0.532);
+}
+
+#banner .contains{
+    text-align: left;
+    padding: 30px 0;
+}
+
+#banner .contains h4{
+    justify-content: left;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+
+#banner .contains h2{
+    font-size: 42px;
+}
+#banner .contains p{
+    font-size: 16px;
+}
+
+#banner .btns a:last-child{
+    margin-top: 0;
+    margin-top: 20px;
+}
+
+#banner .icons{
+    display: flex;
+    margin-top: 50px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 180%;
+    color: #353535;
+}
+#About {
+    margin-top: 50px;
+    background: linear-gradient(to right, #FFCC00,#FFF5CB);
+    position: relative;
+}
+#About h3{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    color: #353535;
+}
+#About p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    color: #353535;
+}
+#About a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+#About a:hover{
+    background: rgb(130, 200, 130);
+    border: 1px solid green;
+    color: black;
+}
+#About .abt1 img{
+    width: 549px;
+    height: 540px;
+}
+
+#About .abt2{
+    padding: 50px;
+}
+
+#About .abt2 h3{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    color: #353535;
+}
+#About .abt2 p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    color: #353535;
+    padding: 20px 0 40px;
+}
+#About .abt2 a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    text-decoration: none;
+    padding: 15px 25px ;
+}
+#About .ellipse span{
+    position: absolute;
+    right: 80px;
+    bottom: 0;
+}
+#About .ellipse span img{
+    height: 80px;
+    width: 150px;
+}
+
+#card .card-wrapper{
+    border-radius: 20px;
+    width: 300px;
+    height: 315px;
+    width: calc(33.33% -40px);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 40px;
+    text-align: center;
+    margin: 80px 0px 60px 65px;
+}
+#Branding{
+    position: relative;
+}
+#Branding .container{
+    background: linear-gradient(to right, #FFCC00,#FFF5CB);
+    border-radius: 30px;
+    margin-left: 120px;
+    margin-top: 60px;
+    margin-bottom: 110px;
+    width: 1040px;
+}
+#Branding .ellipse56 {
+  position: absolute;
+  top: 29%;            /* vertical center-এর মতো */
+  right: 250px;  
+  bottom: 5%;
+  transform: translateY(-50%);
+}
+#Branding .ellipse56 img{
+    height: 60px;
+    width: 60px;
+    position: absolute;
+}
+#Branding .mobile1 img{
+    width: 516px;
+    height: 450px;
+}
+#Branding .mobile2 h2{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 44px;
+    color: #353535;
+    padding-top: 80px;
+}
+
+#Branding .mobile2 p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 190%;
+    color: #353535;
+    padding: 20px 0 30px 0;
+}
+#Branding .mobile2 a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 12px 12px;
+    position: relative;
+}
+
+#Branding .mobile2 a:hover{
+    background-color: white;
+}
+#Small-card .container{
+    width: 1050px
+}
+#Small-card .card1{
+    border-radius: 20px;
+    width: 380px;
+    height: 93px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+    padding: 20px 0 20px 30px;
+}
+#Small-card .card1 img{
+    height: 45px;
+    width: 45px;
+}
+#Small-card h5{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+#Small-card .card2 p{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 180%;
+    color: #353535;
+    padding-left: 20px;
+    padding-top: 0;
+}
+
+#Small-card .card2{
+    border-radius: 20px;
+    width: 380px;
+    height: 93px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+    padding: 20px 0 20px 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+#Small-card .card2 img{
+    height: 45px;
+    width: 45px;
+}
+#Small-card h5{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+#Small-card .card3 p{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 180%;
+    color: #353535;
+    padding-left: 20px;
+    padding-top: 0;
+}
+
+
+#Small-card .card3{
+    border-radius: 20px;
+    width: 380px;
+    height: 93px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+    padding: 20px 0 20px 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+#Small-card .card3 img{
+    height: 45px;
+    width: 45px;
+}
+#Small-card h5{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+#Small-card .card3 p{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 180%;
+    color: #353535;
+    padding-left: 20px;
+    padding-top: 0;
+}
+
+#Small-card .text1 h2{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 45px;
+    text-align: right;
+    color: #353535;
+}
+#Small-card .text1 p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 190%;
+    text-align: right;
+    color: #353535;
+    padding-top: 20px;
+    padding-bottom: 16px;
+}
+
+#Small-card  .num1{
+    margin-right: 30px;
+    font-size: 14px;
+}
+
+#Small-card  .num2{
+   
+    font-size: 14px;
+}
+#Small-card .numm{
+    text-align: right;
+    margin-left: 250px;
+}
+
+#skills .container{
+    margin-top: 150px;
+    width: 1050px;
+    margin-bottom: 140px;
+}
+#skills .skill{
+    padding-left: 150px;
+}
+
+#skills .f-col{
+    padding-right: 30px;
+}
+#skills h2{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 43px;
+    color: #353535;
+}
+#skills .first{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 200%;
+    color: #7a7a7a;
+    padding-bottom: 10px;
+    padding-top: 30px;
+}
+#skills .second{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 200%;
+    color: #7a7a7a;
+    padding-bottom: 10px;
+}
+#skills a{
+    background-color: #FFCC00;
+    padding: 16px 20px;
+    display: inline-flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    line-height: 0;
+    border-radius: 12px;
+    width: 180px;
+    height: 50px;
+}
+#skills .s1{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 290%;
+    text-align: center;
+    color: #353535;
+    border: 1px solid #000;
+    border-radius: 12px;
+    width: 110px;
+    height: 38px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 13px;
+}
+#skills .s2{
+    padding-left: 180px;
+    font-size: 13px;
+}
+#skills .s3{
+    padding-left: 257px;
+}
+#skills .s4{
+    padding-left: 282px;
+}
+#skills .s5{
+    padding-left: 270px;
+}
+#skills .s6{
+    padding-left: 165px;
+}
+#skills .fig{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 180%;
+    color: #353535;
+}
+#skills .photo{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 180%;
+    color: #353535;
+}
+#skills .xd{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 180%;
+    color: #700d60;
+}
+#skills .illustrator{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 180%;
+    color: #234bda;
+}
+#skills .expert{
+    margin-top: 45px;
+    line-height: 20px;
+}
+#services {
+    background-color: #FFF7D5;
+    width: 1264px;
+    height: 700px;
+}
+#services h2{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 35px;
+    text-align: center;
+    color: #353535;
+    padding-top: 65px;
+}
+#services .first p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 180%;
+    text-align: center;
+    color: #7a7a7a;
+    padding-top: 15px;
+    padding-bottom: 30px;
+    width: 600px;
+    margin-left: 280px;
+}
+#services .row{
+    padding-left: 115px;
+    margin-top: 10px;
+}
+#services .row .card1{
+    border-radius: 12px;
+    width: 300px;
+    height: 320px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    background: #fff;
+    margin-top: 60px;
+    text-align: center;
+    font-size: 14px;
+    padding: 45px 20px 20px 30px ;
+}
+#services .card1 img{
+    height: 75px;
+}
+
+#services .card1 h4{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+    padding-top: 10px;
+}
+
+#services .card1 p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 180%;
+    text-align: center;
+    color: #7a7a7a;
+}
+
+
+#services .row .card2{
+    border-radius: 12px;
+    width: 300px;
+    height: 380px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    background: #fff;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+    padding: 50px 20px 0 20px;
+    background: linear-gradient(to bottom, #FFCC00, #FFE476);
+    
+}
+
+#services .card2 img{
+    height: 75px;
+}
+
+#services .card2 h4{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+    padding-top: 12px;
+    padding-bottom: 2px;
+}
+
+#services .card2 p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 180%;
+    text-align: center;
+    color: #7a7a7a;
+}
+
+
+#services .row .card3{
+    border-radius: 12px;
+    width: 300px;
+    height: 320px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    background: #fff;
+    margin-top: 60px;
+    text-align: center;
+    font-size: 14px;
+    padding: 45px 20px 20px 30px ;
+}
+
+#services .card3 img{
+    height: 75px;
+}
+
+#services .card3 h4{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+    padding-top: 10px;
+}
+
+#services .card3 p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 180%;
+    text-align: center;
+    color: #7a7a7a;
+}
+#feedback{
+    background-color: #FBFBFB;
+}
+#feedback .container{
+    margin-top: 70px;
+    margin-bottom: 40px;
+}
+#feedback h3{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 135%;
+    color: #353535;
+}
+#feedback .row{
+    padding: 30px 70px 30px 50px ;
+}
+#feedback .part1{
+    padding-left: 115px;
+}
+#feedback .part1 p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 180%;
+    color: #7a7a7a;
+    width: 630px;
+}
+#feedback img{
+    width: 420px;
+    height: 390px;
+}
+#feedback .part2{
+    padding: 80px 20px;
+}
+#feedback .part2 p:first-child{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 200%;
+    color: #7a7a7a;
+}
+#feedback h6{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #353535;
+    padding-top: 10px;
+}
+#feedback .part2 p:last-child{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 200%;
+    color: #7a7a7a;
+}
+#blog .container{
+    margin-top: 70px;
+    padding-bottom: 30px;
+}
+#blog .row{
+    margin: 60px 50px 80px 115px;
+    padding-right: 20px;
+}
+#blog .col-1{
+    padding-left: 0;
+    padding-right: 0;
+}
+#blog .col-2{
+    padding: 0 0 0 30px;
+}
+#blog .column-1{
+    margin-top: 22px;
+}
+
+#blog h2{
+    padding-bottom: 20px;
+    text-align: end;
+    padding-right: 90px;
+}
+#blog .info1-row img{
+    border-radius: 20px;
+    width: 220px;
+    height: 190px;
+    padding-right: 30px;
+    padding-top: 20px;
+}
+#blog .info2-row p:nth-child(2){
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 190%;
+    color: #7a7a7a;
+    padding-left: 10px;
+    padding-right: 20px;
+}
+#blog .info2-row p:nth-child(3){
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 190%;
+    color: #353535;
+}
+#blog .column-1 > p{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 170%;
+    color: #353535;
+    padding-bottom: 10px;
+}
+#blog .column-1 > a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 190%;
+    color: #353535;
+}
+#blog .column-1 > a span{
+    display: inline-block;
+    transform: rotate(45deg);
+    padding-bottom: 0;
+}
+#blog .col-2 img{
+    padding-top: 20px;
+}
